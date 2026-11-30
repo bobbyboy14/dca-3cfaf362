@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-11-30T03:27+00:00",
+ "generated_utc": "2026-11-30T05:32+00:00",
  "holdings": {
   "NVIDIA": {
    "ticker": "NVDA",
@@ -19,8 +19,8 @@
    "ticker": "2330.TW",
    "currency": "TWD",
    "date": "2026-11-30",
-   "close": 2240.0,
-   "change": 0.02752
+   "close": 2280.0,
+   "change": 0.04587
   },
   "AMD": {
    "ticker": "AMD",
@@ -40,8 +40,8 @@
    "ticker": "000660.KS",
    "currency": "KRW",
    "date": "2026-11-30",
-   "close": 1197000.0,
-   "change": 0.07838
+   "close": 1217000.0,
+   "change": 0.0964
   },
   "ASML": {
    "ticker": "ASML.AS",
@@ -110,29 +110,29 @@
    "ticker": "2454.TW",
    "currency": "TWD",
    "date": "2026-11-30",
-   "close": 3890.0,
-   "change": 0.05707
+   "close": 3965.0,
+   "change": 0.07745
   },
   "Advantest": {
    "ticker": "6857.T",
    "currency": "JPY",
    "date": "2026-11-30",
-   "close": 27630.0,
-   "change": 0.03931
+   "close": 27980.0,
+   "change": 0.05247
   },
   "Tokyo Electron": {
    "ticker": "8035.T",
    "currency": "JPY",
    "date": "2026-11-30",
-   "close": 8402.0,
-   "change": 0.02214
+   "close": 8523.0,
+   "change": 0.03686
   },
   "Kioxia": {
    "ticker": "285A.T",
    "currency": "JPY",
    "date": "2026-11-30",
-   "close": 9110.0,
-   "change": 0.07811
+   "close": 9477.0,
+   "change": 0.12154
   },
   "Infineon": {
    "ticker": "IFX.DE",
@@ -145,8 +145,8 @@
    "ticker": "3711.TW",
    "currency": "TWD",
    "date": "2026-11-30",
-   "close": 553.0,
-   "change": 0.07588
+   "close": 558.0,
+   "change": 0.0856
   },
   "NXP": {
    "ticker": "NXPI",
@@ -173,8 +173,8 @@
    "ticker": "009150.KS",
    "currency": "KRW",
    "date": "2026-11-30",
-   "close": 890000.0,
-   "change": 0.08404
+   "close": 916000.0,
+   "change": 0.11571
   },
   "Coherent": {
    "ticker": "COHR",
@@ -194,8 +194,8 @@
    "ticker": "2303.TW",
    "currency": "TWD",
    "date": "2026-11-30",
-   "close": 90.7,
-   "change": 0.03657
+   "close": 91.4,
+   "change": 0.04457
   },
   "Astera Labs": {
    "ticker": "ALAB",
@@ -208,8 +208,8 @@
    "ticker": "6723.T",
    "currency": "JPY",
    "date": "2026-11-30",
-   "close": 2653.5,
-   "change": 0.02038
+   "close": 2697.5,
+   "change": 0.0373
   }
  }
 }
