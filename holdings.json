@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-01T08:22+00:00",
+ "generated_utc": "2026-12-01T10:56+00:00",
  "holdings": {
   "NVIDIA": {
    "ticker": "NVDA",
@@ -47,8 +47,8 @@
    "ticker": "ASML.AS",
    "currency": "EUR",
    "date": "2026-12-01",
-   "close": 1220.0,
-   "change": 0.01836
+   "close": 1221.4,
+   "change": -0.00049
   },
   "Intel": {
    "ticker": "INTC",
@@ -138,8 +138,8 @@
    "ticker": "IFX.DE",
    "currency": "EUR",
    "date": "2026-12-01",
-   "close": 44.69,
-   "change": 0.02771
+   "close": 45.03,
+   "change": 0.01373
   },
   "ASE Technology": {
    "ticker": "3711.TW",
