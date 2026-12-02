@@ -97,6 +97,24 @@ nav.tabs a::after{transition:opacity .15s ease,transform .15s ease}
 @media(prefers-reduced-motion:reduce){
 nav.tabs a,nav.tabs a::after,#tab-hub .bar i{transition:none;animation:none}
 }
+#tab-hub .pcagr{margin:16px 0 4px}
+#tab-hub .pcagr .rl{justify-content:flex-start;flex-wrap:wrap;gap:2px 10px;color:#e8ecf4;font-size:16px}
+#tab-hub .pcagr .asof{color:#9aa6bd;font-size:13px;font-weight:600}
+#tab-hub .cgrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:12px 16px;margin-top:12px}
+#tab-hub .cgrow .k{color:#9aa6bd;font-size:13px;font-weight:700}
+#tab-hub .cgrow .v{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-top:2px;color:#f3f6fb;font-variant-numeric:tabular-nums;line-height:1.15;white-space:nowrap}
+#tab-hub .cgrow .s{margin-top:3px;color:#c9d1e0;font-size:13px;font-weight:600;line-height:1.35}
+#tab-hub .cgrow .line{margin-top:3px;color:#f3f6fb;font-size:14px;font-weight:600;line-height:1.3;font-variant-numeric:tabular-nums}
+#tab-hub .cgrow .line b{font-size:20px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
+@media(max-width:700px){
+#tab-hub .pcagr{margin:14px 0 2px}
+#tab-hub .cgrow{grid-template-columns:1fr 1fr;gap:12px 10px}
+#tab-hub .cgrow .v{font-size:18px}
+#tab-hub .cgrow .line b{font-size:17px}
+}
+@media(max-width:420px){
+#tab-hub .cgrow{grid-template-columns:1fr}
+}
 </style></head><body><div class="w">
 <h1>Bob's Hub</h1>
 <nav class="tabs"><a href="#hub" data-t="hub">Hub</a><a href="tesla-2030.html">Tesla 2030</a></nav>
@@ -105,6 +123,17 @@ nav.tabs a,nav.tabs a::after,#tab-hub .bar i{transition:none;animation:none}
 <div class="buy" id="buy">…</div></div>
 <div><h2>Portfolio</h2>
 <div class="tot" id="tot"><div class="h">…</div></div></div></div>
+<article class="pcard pcagr" aria-label="Portfolio CAGR as of 2 Dec 2026">
+<div class="rl"><span>Portfolio CAGR</span><span class="asof">as of 2 Dec 2026</span></div>
+<div class="cgrow">
+<div><div class="k">Started</div><div class="v">15 Nov 2025</div><div class="s">first TSLA buy</div></div>
+<div><div class="k">Total invested</div><div class="v">A$44,975</div></div>
+<div><div class="k">Current value</div><div class="v up">A$45,267</div></div>
+<div><div class="k">Growth per year</div><div class="line up"><b>0.62%</b> simple</div><div class="line up"><b>1.28%</b> money-weighted</div></div>
+<div><div class="k">In 1 year</div><div class="line"><b>A$45,549</b> at 0.62%</div><div class="line"><b>A$45,847</b> at 1.28%</div></div>
+<div><div class="k">In 2 years</div><div class="line"><b>A$45,832</b> at 0.62%</div><div class="line"><b>A$46,434</b> at 1.28%</div></div>
+</div>
+</article>
 <h2>Performance</h2>
 <div class="perf" id="perf"></div>
 <section class="recoup">
