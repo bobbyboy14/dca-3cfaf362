@@ -1,215 +1,215 @@
 {
- "generated_utc": "2026-12-07T18:03+00:00",
+ "generated_utc": "2026-12-08T06:11+00:00",
  "holdings": {
   "NVIDIA": {
    "ticker": "NVDA",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 129.59,
-   "change": -0.06642
+   "close": 130.87,
+   "change": -0.0572
   },
   "Micron": {
    "ticker": "MU",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 670.1,
-   "change": -0.07837
+   "close": 678.12,
+   "change": -0.06734
   },
   "TSMC": {
    "ticker": "2330.TW",
    "currency": "TWD",
-   "date": "2026-12-04",
-   "close": 2260.0,
-   "change": -0.02376
+   "date": "2026-12-08",
+   "close": 2130.0,
+   "change": -0.00467
   },
   "AMD": {
    "ticker": "AMD",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 426.59,
-   "change": -0.05442
+   "close": 428.69,
+   "change": -0.04976
   },
   "Broadcom": {
    "ticker": "AVGO",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 307.89,
-   "change": -0.02929
+   "close": 310.22,
+   "change": -0.02194
   },
   "SK hynix": {
    "ticker": "000660.KS",
    "currency": "KRW",
-   "date": "2026-12-04",
-   "close": 1253000.0,
-   "change": -0.06283
+   "date": "2026-12-08",
+   "close": 1258500.0,
+   "change": 0.01985
   },
   "ASML": {
    "ticker": "ASML.AS",
    "currency": "EUR",
-   "date": "2026-12-07",
-   "close": 1222.6,
-   "change": -0.01004
+   "date": "2026-12-04",
+   "close": 1235.0,
+   "change": -0.02279
   },
   "Intel": {
    "ticker": "INTC",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 54.62,
-   "change": -0.06648
+   "close": 55.64,
+   "change": -0.04905
   },
   "Applied Materials": {
    "ticker": "AMAT",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 310.82,
-   "change": -0.03354
+   "close": 312.06,
+   "change": -0.02966
   },
   "Lam Research": {
    "ticker": "LRCX",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 188.04,
-   "change": -0.04308
+   "close": 190.42,
+   "change": -0.03094
   },
   "Texas Instruments": {
    "ticker": "TXN",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 272.51,
-   "change": -0.0343
+   "close": 274.31,
+   "change": -0.02792
   },
   "KLA": {
    "ticker": "KLAC",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 139.38,
-   "change": -0.04308
+   "close": 140.18,
+   "change": -0.03756
   },
   "Analog Devices": {
    "ticker": "ADI",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 338.73,
-   "change": -0.03245
+   "close": 339.26,
+   "change": -0.03093
   },
   "Qualcomm": {
    "ticker": "QCOM",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 154.71,
-   "change": -0.04485
+   "close": 155.93,
+   "change": -0.03729
   },
   "Marvell": {
    "ticker": "MRVL",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 146.12,
-   "change": -0.03815
+   "close": 146.71,
+   "change": -0.03423
   },
   "MediaTek": {
    "ticker": "2454.TW",
    "currency": "TWD",
-   "date": "2026-12-04",
-   "close": 3850.0,
-   "change": -0.0363
+   "date": "2026-12-08",
+   "close": 3775.0,
+   "change": 0.01342
   },
   "Advantest": {
    "ticker": "6857.T",
    "currency": "JPY",
-   "date": "2026-12-04",
-   "close": 27950.0,
-   "change": -0.05829
+   "date": "2026-12-08",
+   "close": 28095.0,
+   "change": 0.01134
   },
   "Tokyo Electron": {
    "ticker": "8035.T",
    "currency": "JPY",
-   "date": "2026-12-04",
-   "close": 8536.0,
-   "change": -0.06914
+   "date": "2026-12-08",
+   "close": 8788.0,
+   "change": 0.05435
   },
   "Kioxia": {
    "ticker": "285A.T",
    "currency": "JPY",
-   "date": "2026-12-04",
-   "close": 9743.0,
-   "change": -0.06046
+   "date": "2026-12-08",
+   "close": 9916.0,
+   "change": -0.02209
   },
   "Infineon": {
    "ticker": "IFX.DE",
    "currency": "EUR",
-   "date": "2026-12-07",
-   "close": 45.4,
-   "change": -0.03477
+   "date": "2026-12-04",
+   "close": 47.03,
+   "change": -0.01734
   },
   "ASE Technology": {
    "ticker": "3711.TW",
    "currency": "TWD",
-   "date": "2026-12-04",
-   "close": 579.0,
-   "change": -0.01531
+   "date": "2026-12-08",
+   "close": 538.0,
+   "change": -0.00738
   },
   "NXP": {
    "ticker": "NXPI",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 258.51,
-   "change": -0.03757
+   "close": 258.26,
+   "change": -0.0385
   },
   "TE Connectivity": {
    "ticker": "TEL",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 212.0,
-   "change": -0.02128
+   "close": 211.74,
+   "change": -0.02248
   },
   "Monolithic Power": {
    "ticker": "MPWR",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 1306.06,
-   "change": -0.02514
+   "close": 1307.28,
+   "change": -0.02423
   },
   "Samsung Electro-Mechanics": {
    "ticker": "009150.KS",
    "currency": "KRW",
-   "date": "2026-12-04",
+   "date": "2026-12-08",
    "close": 965000.0,
-   "change": -0.08962
+   "change": 0.00626
   },
   "Coherent": {
    "ticker": "COHR",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 236.76,
-   "change": -0.03086
+   "close": 238.95,
+   "change": -0.0219
   },
   "Teradyne": {
    "ticker": "TER",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 222.08,
-   "change": -0.05739
+   "close": 221.81,
+   "change": -0.05853
   },
   "UMC": {
    "ticker": "2303.TW",
    "currency": "TWD",
-   "date": "2026-12-04",
-   "close": 91.5,
-   "change": -0.03379
+   "date": "2026-12-08",
+   "close": 88.9,
+   "change": 0.02067
   },
   "Astera Labs": {
    "ticker": "ALAB",
    "currency": "USD",
    "date": "2026-12-07",
-   "close": 185.09,
-   "change": -0.08112
+   "close": 186.61,
+   "change": -0.07357
   },
   "Renesas": {
    "ticker": "6723.T",
    "currency": "JPY",
-   "date": "2026-12-04",
-   "close": 2809.5,
-   "change": -0.05036
+   "date": "2026-12-08",
+   "close": 2829.0,
+   "change": 0.02407
   }
  }
 }
