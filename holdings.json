@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-09T03:58+00:00",
+ "generated_utc": "2026-12-09T06:46+00:00",
  "holdings": {
   "NVIDIA": {
    "ticker": "NVDA",
@@ -40,8 +40,8 @@
    "ticker": "000660.KS",
    "currency": "KRW",
    "date": "2026-12-09",
-   "close": 1243000.0,
-   "change": -0.02126
+   "close": 1228000.0,
+   "change": -0.03307
   },
   "ASML": {
    "ticker": "ASML.AS",
@@ -110,29 +110,29 @@
    "ticker": "2454.TW",
    "currency": "TWD",
    "date": "2026-12-09",
-   "close": 3660.0,
-   "change": -0.03046
+   "close": 3605.0,
+   "change": -0.04503
   },
   "Advantest": {
    "ticker": "6857.T",
    "currency": "JPY",
    "date": "2026-12-09",
-   "close": 26505.0,
-   "change": -0.05457
+   "close": 26760.0,
+   "change": -0.04548
   },
   "Tokyo Electron": {
    "ticker": "8035.T",
    "currency": "JPY",
    "date": "2026-12-09",
-   "close": 8004.0,
-   "change": -0.08869
+   "close": 8078.0,
+   "change": -0.08027
   },
   "Kioxia": {
    "ticker": "285A.T",
    "currency": "JPY",
    "date": "2026-12-09",
-   "close": 9246.0,
-   "change": -0.07001
+   "close": 9377.0,
+   "change": -0.05683
   },
   "Infineon": {
    "ticker": "IFX.DE",
@@ -145,8 +145,8 @@
    "ticker": "3711.TW",
    "currency": "TWD",
    "date": "2026-12-09",
-   "close": 532.0,
-   "change": -0.01115
+   "close": 527.0,
+   "change": -0.02045
   },
   "NXP": {
    "ticker": "NXPI",
@@ -173,8 +173,8 @@
    "ticker": "009150.KS",
    "currency": "KRW",
    "date": "2026-12-09",
-   "close": 952000.0,
-   "change": -0.01653
+   "close": 948500.0,
+   "change": -0.02014
   },
   "Coherent": {
    "ticker": "COHR",
@@ -194,8 +194,8 @@
    "ticker": "2303.TW",
    "currency": "TWD",
    "date": "2026-12-09",
-   "close": 86.7,
-   "change": -0.02475
+   "close": 86.5,
+   "change": -0.027
   },
   "Astera Labs": {
    "ticker": "ALAB",
@@ -208,8 +208,8 @@
    "ticker": "6723.T",
    "currency": "JPY",
    "date": "2026-12-09",
-   "close": 2668.0,
-   "change": -0.04321
+   "close": 2691.5,
+   "change": -0.03479
   }
  }
 }
