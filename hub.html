@@ -69,6 +69,7 @@ tr.need td{font-size:12px;color:#c9d1e0;padding-top:0;border-bottom:1px solid #2
 #tab-hub .pr span:first-child{color:#9aa6bd}
 #tab-hub .pd{margin-top:6px;color:#9aa6bd;font-size:13px}
 #rc .rcards{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+#tab-hub .rcard.txs{grid-column:1/-1;box-shadow:inset 3px 0 0 #e8a84a}
 #tab-hub .bar{height:8px;margin-top:10px;border-radius:99px;background:#0e1422;overflow:hidden}
 #tab-hub .bar i{display:block;height:100%;width:var(--p);border-radius:99px;background:linear-gradient(90deg,#2d5b8a,#9ec5ff)}
 #tab-hub .rcard.btc .bar i{background:linear-gradient(90deg,#8a6a22,#ffd166)}
@@ -97,45 +98,43 @@ nav.tabs a::after{transition:opacity .15s ease,transform .15s ease}
 @media(prefers-reduced-motion:reduce){
 nav.tabs a,nav.tabs a::after,#tab-hub .bar i{transition:none;animation:none}
 }
-#tab-hub .pcagr{margin:16px 0 4px}
-#tab-hub .pcagr .rl{justify-content:flex-start;flex-wrap:wrap;gap:2px 10px;color:#e8ecf4;font-size:16px}
-#tab-hub .pcagr .asof{color:#9aa6bd;font-size:13px;font-weight:600}
-#tab-hub .cgrow{display:grid;grid-template-columns:repeat(auto-fit,minmax(168px,1fr));gap:12px 16px;margin-top:12px}
-#tab-hub .cgrow .k{color:#9aa6bd;font-size:13px;font-weight:700}
-#tab-hub .cgrow .v{font-size:22px;font-weight:800;letter-spacing:-.02em;margin-top:2px;color:#f3f6fb;font-variant-numeric:tabular-nums;line-height:1.15;white-space:nowrap}
-#tab-hub .cgrow .s{margin-top:3px;color:#c9d1e0;font-size:13px;font-weight:600;line-height:1.35}
-#tab-hub .cgrow .line{margin-top:3px;color:#f3f6fb;font-size:14px;font-weight:600;line-height:1.3;font-variant-numeric:tabular-nums}
-#tab-hub .cgrow .line b{font-size:20px;font-weight:800;letter-spacing:-.02em;white-space:nowrap}
-@media(max-width:700px){
-#tab-hub .pcagr{margin:14px 0 2px}
-#tab-hub .cgrow{grid-template-columns:1fr 1fr;gap:12px 10px}
-#tab-hub .cgrow .v{font-size:18px}
-#tab-hub .cgrow .line b{font-size:17px}
-}
-@media(max-width:420px){
-#tab-hub .cgrow{grid-template-columns:1fr}
-}
+#tab-hub .buyticks{display:flex;flex-wrap:wrap;gap:8px 16px;margin-top:12px;font-size:18px;font-weight:700}
+#tab-hub .buyticks label{display:flex;align-items:center;gap:8px}
+#tab-hub .buyticks input{width:22px;height:22px;flex:none}
+#tab-hub .buyrule,#tab-hub .buyparts{margin-top:10px;font-size:16px;line-height:1.4;font-weight:600;color:#e8ecf4}
+#tab-hub .buyparts summary{cursor:pointer}
+#tab-hub .buyparts p,#tab-hub .buy .bnote{margin:8px 0 0;font-size:16px;font-weight:600;line-height:1.4}
+#tab-hub .r1 .tot{flex:0 0 auto}
+#tab-hub .pfline{margin:10px 0 0;font-size:18px;font-weight:700;line-height:1.35}
+#tab-hub .cagrnote{margin:8px 0 0;color:#c9d1e0;font-size:15px;line-height:1.45}
+#tab-hub .gl{margin-top:8px;padding-top:8px;border-top:1px solid #222b40;font-size:15px;line-height:1.4;font-weight:600}
 </style></head><body><div class="w">
 <h1>Bob's Hub</h1>
 <nav class="tabs"><a href="#hub" data-t="hub">Hub</a><a href="tesla-2030.html">Tesla 2030</a></nav>
 <div id="tab-hub">
 <div class="r1"><div><h2>This Week's Buy</h2>
-<div class="buy" id="buy">…</div></div>
-<div><h2>Portfolio</h2>
-<div class="tot" id="tot"><div class="h">…</div></div></div></div>
-<article class="pcard pcagr" aria-label="Portfolio CAGR as of 2 Dec 2026">
-<div class="rl"><span>Portfolio CAGR</span><span class="asof">as of 2 Dec 2026</span></div>
-<div class="cgrow">
-<div><div class="k">Started</div><div class="v">15 Nov 2025</div><div class="s">first TSLA buy</div></div>
-<div><div class="k">Total invested</div><div class="v">A$44,975</div></div>
-<div><div class="k">Current value</div><div class="v up">A$45,267</div></div>
-<div><div class="k">Growth per year</div><div class="line up"><b>0.62%</b> simple</div><div class="line up"><b>1.28%</b> money-weighted</div></div>
-<div><div class="k">In 1 year</div><div class="line"><b>A$45,549</b> at 0.62%</div><div class="line"><b>A$45,847</b> at 1.28%</div></div>
-<div><div class="k">In 2 years</div><div class="line"><b>A$45,832</b> at 0.62%</div><div class="line"><b>A$46,434</b> at 1.28%</div></div>
+<div class="buy" id="buy">
+<div id="buyMain">…</div>
+<div class="buyticks" id="buyTicks">
+<label><input type="checkbox" data-k="SEMI"> SEMI <span id="buyScSEMI"></span></label>
+<label><input type="checkbox" data-k="TSLA"> Tesla <span id="buyScTSLA"></span></label>
+<label><input type="checkbox" data-k="SPCX"> SpaceX <span id="buyScSPCX"></span></label>
 </div>
-</article>
+<p class="buyrule">Clear boxes: the highest score gets the whole weekly amount. Tick one and that one gets it. Tick more than one and they share that amount by score, so a higher score gets more dollars. The amount is A$75 times the multiplier, rounded up to the next dollar. The multiplier stays between 0 and 4. With several ticked, the multiplier is the one on the highest score you ticked.</p>
+<details class="buyparts"><summary>How the score and multiplier work</summary>
+<p>The score is the average of three point counts. Each count is how far today's price sits under a mark, in percent. Under the mark scores points. Over the mark scores negative points. The marks are the 52-week high, what you paid in A$ per unit, and the 200-day average.</p>
+<p>The multiplier is 0 when the price is over 1.6 times that average, 0.5 between 1.3 and 1.6, and 1 between 1 and 1.3. Below the average it is 1 plus 0.1 for each 1% below. Add 0.5 when the price is 30% or more under the high, or 1 when it is 50% or more under the high. Add 0.5 when the weekly RSI is under 35. If every ticked score is zero or below, the dollars are shared equally.</p>
+<p id="buyNote"></p>
+<div id="buyParts"></div>
+</details>
+</div></div>
+<div><h2>Portfolio</h2>
+<div class="tot" id="tot"><div class="h">…</div></div>
+<p id="pfCagr" class="pfline" hidden></p>
+</div></div>
 <h2>Performance</h2>
 <div class="perf" id="perf"></div>
+<p id="cagrNote" class="cagrnote" hidden></p>
 <section class="recoup">
 <h2>Recoup targets</h2>
 <div id="rc"></div>
@@ -166,19 +165,44 @@ function newsOnly(t){let s=String(t||"");
   return s.replace(/[\s,;]+$/,"").replace(/\s+([,.;])/g,"$1").trim();}
 const LV={none:["none","Zero threats"],watch:["watch","Watch"],alert:["alert","Alert"]};
 const get=u=>fetch(u,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json()}).catch(()=>null);
+/* Weekly buy: same three-part score as the hub indicator, multiplier capped 0 to 4. */
+function weeklyCloses(pairs){const weeks=new Map();
+  for(const [ds,v] of pairs||[]){const dt=new Date(ds+"T00:00:00Z");const add=(5-dt.getUTCDay()+7)%7;const fri=new Date(dt.getTime()+add*86400000).toISOString().slice(0,10);weeks.set(fri,+v);}
+  return [...weeks.keys()].sort().map(k=>weeks.get(k));}
+function wilderRsi(vals,n){n=n||14;if(!vals||vals.length<n+1)return null;const up=[],dn=[];
+  for(let i=1;i<vals.length;i++){const ch=vals[i]-vals[i-1];up.push(Math.max(ch,0));dn.push(Math.max(-ch,0));}
+  let au=up[0],ad=dn[0];const a=1/n;
+  for(let i=1;i<up.length;i++){au=(1-a)*au+a*up[i];ad=(1-a)*ad+a*dn[i];}
+  if(ad===0)return 100;const rs=au/ad;return 100-100/(1+rs);}
+function buyMultiplier(mayer,dd,rsi){let m;if(mayer>1.6)m=0;else if(mayer>1.3)m=0.5;else if(mayer>=1)m=1;else m=1+(1-mayer)*10;
+  const below=-dd;if(below>=0.5)m+=1;else if(below>=0.3)m+=0.5;if(rsi!=null&&rsi<35)m+=0.5;return Math.max(0,Math.min(4,m));}
+function buyAmount(mult){return mult<=0?0:Math.ceil(75*mult-1e-9);}
+function splitDollars(total,items){const w=items.map(it=>Math.max(0,it.score));const sum=w.reduce((a,b)=>a+b,0);
+  if(!(total>0))return items.map(it=>Object.assign({},it,{aud:0}));
+  if(!(sum>0)){const base=Math.floor(total/items.length);let rem=total-base*items.length;return items.map((it,i)=>Object.assign({},it,{aud:base+(i<rem?1:0)}));}
+  const raw=w.map(x=>total*x/sum),flo=raw.map(x=>Math.floor(x));let rem=total-flo.reduce((a,b)=>a+b,0);
+  const order=raw.map((x,i)=>({i,f:x-flo[i]})).sort((a,b)=>b.f-a.f||a.i-b.i);const out=flo.slice();
+  for(let k=0;k<rem;k++)out[order[k].i]++;return items.map((it,i)=>Object.assign({},it,{aud:out[i]}));}
+function moneyRate(flows,endValue,endDate){const end=Date.parse(endDate+"T00:00:00Z");
+  const items=flows.map(([ds,amt])=>[(end-Date.parse(ds+"T00:00:00Z"))/86400000/365.25,amt]);
+  const f=r=>items.reduce((s,[t,amt])=>s+amt*Math.pow(1+r,t),0)-endValue;
+  let lo=-0.9999,hi=10;if(!(endValue>0)||f(lo)*f(hi)>0)return null;
+  for(let i=0;i<200;i++){const mid=(lo+hi)/2;if(f(lo)*f(mid)<=0)hi=mid;else lo=mid;}return (lo+hi)/2;}
+function niceDate(iso){const d=new Date(iso+"T00:00:00Z"),m=["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"];return d.getUTCDate()+" "+m[d.getUTCMonth()]+" "+d.getUTCFullYear();}
+function weekSpan(iso){const dt=new Date(iso+"T00:00:00Z"),mon=new Date(dt.getTime()-((dt.getUTCDay()+6)%7)*86400000),sun=new Date(mon.getTime()+6*86400000);
+  const w=["Sun","Mon","Tue","Wed","Thu","Fri","Sat"],day=d=>w[d.getUTCDay()]+" "+niceDate(d.toISOString().slice(0,10));return day(mon)+" to "+day(sun);}
 (async()=>{
   const t=Date.now();
-  const [d,cg,sec,wk,mk]=await Promise.all([get("data.json?t="+t),
+  const [d,cg,sec,mk]=await Promise.all([get("data.json?t="+t),
     get("https://api.coingecko.com/api/v3/simple/price?ids=bitcoin&vs_currencies=aud,usd"),
-    get("security.json?t="+t),get("weekly.json?t="+t),get("market.json?t="+t)]);
+    get("security.json?t="+t),get("market.json?t="+t)]);
   if(mk&&mk.scores){const C={"On track":"up","Mixed":"amber","Behind":"down"},N=(mk.needed&&mk.needed.assets)||{},NC={"On track":"up","Stretch":"amber","Behind":"down"};
     if($("sc"))$("sc").innerHTML=["TSLA","SEMI"].filter(k=>mk.scores[k]).map(k=>{const x=mk.scores[k];const P=x.points||{},g=Number(x.score),G=isNaN(g)?null:g>=7?["On track","up"]:g>=6?["Mixed","amber"]:["Behind","down"];return "<div><div class='t'>"+k+"</div>"+(G?"<div class='gr "+G[1]+"'>Growth: "+G[0]+"</div>":"")+"<div class='sv'>"+"<span class='st "+(G?G[1]:(C[x.status]||""))+"' title='"+esc(G?G[0]:x.status)+"'>"+x.score+"/10</span>"+"</div>"+(N[k]?(r=>"<div class='bt "+(r>0?"up":r<0?"down":"")+"' data-k='"+k+"'>This year CAGR: "+(r>0?"+":"")+r+"%</div>")(Math.round(N[k].recent*100)):"")+"</div>"}).join("");}
   if(mk&&$("du")){const u=new Date(mk.updated).toLocaleString("en-AU",{timeZone:"Australia/Melbourne",weekday:"short",day:"numeric",month:"short",hour:"numeric",minute:"2-digit"});
     const rows=["BTC","TSLA","MSTR","SEMI"].filter(k=>mk.assets[k]).map(k=>{const note=newsOnly(mk.assets[k].note);return note?"<div class='r'><span class='t'>"+k+"</span> "+esc(note)+"</div>":"";}).join("");
     $("du").innerHTML="<div class='d'>"+u+" AEDT</div><div class='hl'>"+esc(newsOnly(mk.headline))+"</div>"+rows;$("du").hidden=false;$("duh").hidden=false;}
-  $("buy").innerHTML=wk?"<b>"+esc(wk.pick==="SPCX"?"SpaceX (SPCX)":wk.pick)+"</b><div style='margin-top:10px'><b>A$"+Math.ceil(wk.amount_aud)+"</b></div>"+(wk.multiplier!=null?"<div style='margin-top:6px'>Multiplier: "+(+wk.multiplier).toFixed(2)+"×</div>":""):"Not available";
-
   const countRecoup=root=>{if(!root||!root.querySelectorAll)return;const reduce=typeof matchMedia==="function"&&matchMedia("(prefers-reduced-motion: reduce)").matches;root.querySelectorAll(".num").forEach(el=>{const final=el.getAttribute("data-final");if(reduce||typeof requestAnimationFrame!=="function"){el.textContent=final;return;}const n=+el.getAttribute("data-n"),dec=+el.getAttribute("data-d")||0,pre=el.getAttribute("data-p")||"",t0=performance.now();const step=now=>{const u=Math.min(1,(now-t0)/800),e=1-Math.pow(1-u,3),v=n*e;el.textContent=pre+(dec?v.toFixed(dec):Math.round(v).toLocaleString("en-AU"));if(u<1)requestAnimationFrame(step);else el.textContent=final;};requestAnimationFrame(step);});};
+  let cagrBy=null;
   const renderPerf=()=>{if(!$("perf"))return;const name={TSLA:"Tesla",SEMI:"SEMI",SPCX:"SpaceX"};
     const money=a=>a.ccy+Math.round(a.px).toLocaleString("en-AU");
     const pct=x=>(x*100).toFixed(1)+"%";
@@ -193,7 +217,8 @@ const get=u=>fetch(u,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json
             ?"<div class='pr'><span>To break-even</span><span class='up'>In profit +"+pct(from)+"</span></div>"
             :"<div class='pr'><span>To break-even</span><span class='amber'>+"+pct(back)+"</span></div>")
           +"</div>";}
-      return "<article class='pcard "+k.toLowerCase()+"'><div class='rl'>"+name[k]+"</div>"+val+px+"</article>";
+      const grow=cagrBy&&cagrBy[k]?cagrBy[k].html:"";
+      return "<article class='pcard "+k.toLowerCase()+"'><div class='rl'>"+name[k]+"</div>"+val+px+grow+"</article>";
     }).join("");};
   const COST={TSLA:{units:33,cost:21264.81},SEMI:{units:460,cost:15265.39},SPCX:{units:41.75691899,cost:8347.45}};
   /* Avg buy shown rounded to the nearest whole unit. Drawdown and break-even use the exact prices: TSLA US$420.64, SEMI 15,265.39/460 = A$33.1856 (sheet shows A$33.19), SPCX US$135.93. Recoup targets still use the 447-unit bitcoin-proceeds lot and the original 20.75691899-share SpaceX lot. */
@@ -202,7 +227,7 @@ const get=u=>fetch(u,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json
   /* MSTR (21.58735618 shares) sold 2 Nov 2026 for US$2,889.59 net = A$4,114.47 at AUD/USD 0.7023 vs A$4,990 put in; all of it went into 20.75691899 SPCX (SpaceX) at US$139.07. Left over: A$875.53 put in, A$0 cash, realised -A$875.53 */
   const SOLD={cost:(16500-14898.51)+(4990-4114.47),cash:(14929.56-14898.51)+0,realised:(14929.56-16500)+(4114.47-4990)};
   /* Paired recoup targets (Bob, 2 Nov 2026): Bitcoin loss A$1,570.44 recouped by SEMI; MSTR loss A$875.53 recouped by SpaceX. AUD/USD 0.7023 fixed (2 Nov 2026). */
-  const RC=()=>{const ST=(14898.51+1570.44)/447,XT=(4114.47+875.53)/20.75691899*0.7023,sp=V&&V.SEMI?V.SEMI.price_aud:null,xp=d&&d.today&&d.today.SPCX?d.today.SPCX.close:null;const go=(p,t,c)=>p==null?"":" Now "+c+p.toFixed(2)+", "+(p>=t?"target reached":"+"+((t/p-1)*100).toFixed(1)+"% to go")+".";
+  const RC=()=>{const ST=(14898.51+1570.44)/447,XT=(4114.47+875.53)/20.75691899*0.7023,TX=(8347.45+663.96)/41.75691899*0.7023,sp=V&&V.SEMI?V.SEMI.price_aud:null,xp=d&&d.today&&d.today.SPCX?d.today.SPCX.close:null;const go=(p,t,c)=>p==null?"":" Now "+c+p.toFixed(2)+", "+(p>=t?"target reached":"+"+((t/p-1)*100).toFixed(1)+"% to go")+".";
     const share=(now,tgt)=>{if(now==null||!(tgt>0)||now!==now)return null;return Math.max(0,Math.min(100,now/tgt*100));};
     const bar=(now,tgt)=>{const p=share(now,tgt);if(p==null)return "";const s=p.toFixed(1);return "<div class='bar' role='progressbar' aria-valuemin='0' aria-valuemax='100' aria-valuenow='"+s+"' aria-valuetext='Current price as share of recoup target: "+s+"%' title='Current price as share of recoup target'><i style='--p:"+s+"%'></i></div><div class='bp' aria-hidden='true'>"+s+"%</div>";};
     const num=(final,n,dec,pre)=>"<span class='rcsr'>"+final+"</span><span class='num' aria-hidden='true' data-final='"+final+"' data-n='"+n+"' data-d='"+dec+"' data-p='"+pre+"'>"+final+"</span>";
@@ -211,14 +236,80 @@ const get=u=>fetch(u,{cache:"no-store"}).then(r=>{if(!r.ok)throw 0;return r.json
     const im="<svg viewBox='0 0 24 24' aria-hidden='true'><rect x='3' y='3' width='18' height='18' rx='5' fill='#3a1e22'/></svg>";
     const ix="<svg viewBox='0 0 24 24' aria-hidden='true'><circle cx='12' cy='12' r='8' fill='#1b2740' stroke='#9ec5ff' stroke-width='1.5'/></svg>";
     const semiP="A$"+ST.toFixed(2),spxP="US$"+XT.toFixed(2);
-    return "<div class='rcards'><article class='rcard btc'><div class='rl'>"+ib+"Bitcoin loss</div><div class='rv'>"+num("A$1,570","1570","0","A$")+"</div><div class='rl sp'>"+isvg+"SEMI</div><div class='rv sm'>"+num(semiP,ST.toFixed(2),"2","A$")+"</div><div class='ru'>per share</div>"+bar(sp,ST)+"</article><article class='rcard mstr'><div class='rl'>"+im+"MSTR loss</div><div class='rv'>"+num("A$876","876","0","A$")+"</div><div class='rl sp'>"+ix+"SpaceX</div><div class='rv sm'>"+num(spxP,XT.toFixed(2),"2","US$")+"</div><div class='ru'>per share</div>"+bar(xp,XT)+"</article></div>";
+    const txP="US$"+TX.toFixed(2);
+    const txLine=xp==null?"":"<div class='ru'>"+(xp>=TX?"Target reached. Now US$"+xp.toFixed(2)+".":"Not there yet. Now US$"+xp.toFixed(2)+".")+"</div>";
+    return "<div class='rcards'><article class='rcard btc'><div class='rl'>"+ib+"Bitcoin loss</div><div class='rv'>"+num("A$1,570","1570","0","A$")+"</div><div class='rl sp'>"+isvg+"SEMI</div><div class='rv sm'>"+num(semiP,ST.toFixed(2),"2","A$")+"</div><div class='ru'>per share</div>"+bar(sp,ST)+"</article><article class='rcard mstr'><div class='rl'>"+im+"MSTR loss</div><div class='rv'>"+num("A$876","876","0","A$")+"</div><div class='rl sp'>"+ix+"SpaceX</div><div class='rv sm'>"+num(spxP,XT.toFixed(2),"2","US$")+"</div><div class='ru'>per share</div>"+bar(xp,XT)+"</article><article class='rcard txs'><div class='rl'>"+ix+"SpaceX – Tesla 8-share sale loss</div><div class='rv'>"+num("A$663.96","663.96","2","A$")+"</div><div class='ru'>gain at target</div><div class='rv sm'>"+num(txP,TX.toFixed(2),"2","US$")+"</div><div class='ru'>per share</div>"+bar(xp,TX)+txLine+"</article></div>";
   };
   const V=d&&d.value_inputs,A=n=>"A$"+Math.round(Math.abs(n)).toLocaleString("en-AU");
+  /* Dated A$ payments from the Transactions tab. Tesla's 9 Dec 2026 sale is money that came back. */
+  const FLOWS={
+    TSLA:[["2025-11-15",700],["2025-11-15",636],["2025-11-15",260],["2025-11-18",365],["2025-11-22",606],["2025-12-09",200],["2025-12-20",1474],["2025-12-22",750],["2025-12-23",5020],["2026-01-06",1341],["2026-01-07",3929],["2026-01-28",926],["2026-02-06",1003],["2026-02-13",935],["2026-02-19",930],["2026-02-28",1050],["2026-03-08",500],["2026-03-09",500],["2026-03-24",997],["2026-03-28",494],["2026-04-28",510],["2026-07-21",539],["2026-07-21",490],["2026-07-24",934],["2026-07-28",446],["2026-07-28",46],["2026-12-09",-4330.19]],
+    SEMI:[["2026-11-02",14898.51],["2026-11-06",167.94],["2026-11-23",198.94]],
+    SPCX:[["2026-11-02",4114.47],["2026-12-09",4232.98]]
+  };
+  const BUY_NAME={SEMI:"SEMI",TSLA:"Tesla",SPCX:"SpaceX"};
+  function scoreRows(){
+    const keys=["SEMI","TSLA","SPCX"];
+    if(!d||!d.value_inputs||!d.series||!keys.every(k=>d.value_inputs[k]&&d.series[k]&&COST[k]))return null;
+    return keys.map(k=>{
+      const v=d.value_inputs[k],price=v.price_aud,high=Math.max(v.high_52w_aud,price),dd=price/high-1;
+      const vs=price/(COST[k].cost/COST[k].units)-1,mayer=price/v.sma200_aud;
+      const pa=-dd*100,pb=-vs*100,pc=(1-mayer)*100,score=(pa+pb+pc)/3;
+      const rsi=wilderRsi(weeklyCloses(d.series[k])),mult=buyMultiplier(mayer,dd,rsi);
+      return {k,name:BUY_NAME[k],pa,pb,pc,score,rsi,mult,amount:buyAmount(mult),date:v.date,closes:d.series[k].length,first:d.series[k][0][0]};
+    }).sort((a,b)=>b.score-a.score||b.mult-a.mult||(a.k<b.k?-1:1));
+  }
+  function renderBuy(){
+    const main=$("buyMain");if(!main)return;
+    const rows=scoreRows();
+    if(!rows){main.textContent="Not available";return;}
+    const picked=[...document.querySelectorAll("#buyTicks input:checked")].map(el=>el.dataset.k);
+    const pool=picked.length?rows.filter(r=>picked.includes(r.k)):[rows[0]];
+    const leader=pool[0],aud=n=>"A$"+Math.round(n).toLocaleString("en-AU");
+    rows.forEach(r=>{const el=$("buySc"+r.k);if(el)el.textContent="· score "+r.score.toFixed(1);});
+    const when="<div class='bnote'>"+esc(weekSpan(leader.date))+". Prices are the "+esc(niceDate(leader.date))+" closes.</div>";
+    let body;
+    if(pool.length<2){
+      body=when+"<b>"+esc(leader.name)+"</b><div style='margin-top:10px'><b>"+aud(leader.amount)+"</b></div><div style='margin-top:6px'>Multiplier: "+leader.mult.toFixed(2)+"×</div>";
+    }else{
+      const parts=splitDollars(leader.amount,pool);
+      body=when+"<b>"+parts.map(r=>esc(r.name)).join(" and ")+"</b><div style='margin-top:10px'><b>"+aud(leader.amount)+"</b> together</div>"
+        +parts.map(r=>"<div style='margin-top:6px'>"+esc(r.name)+" <b>"+aud(r.aud)+"</b></div>").join("")
+        +"<div style='margin-top:6px'>Multiplier: "+leader.mult.toFixed(2)+"× from "+esc(leader.name)+", the highest score ticked</div>";
+    }
+    main.innerHTML=body;
+    const spx=rows.find(r=>r.k==="SPCX"),note=$("buyNote");
+    if(note)note.textContent=spx&&spx.closes<200?"SpaceX uses its high and average since "+niceDate(spx.first)+" ("+spx.closes+" closes). It does not yet have a full year or 200 days. Tesla and SEMI use a real 52-week high and 200-day average.":"";
+    const box=$("buyParts");
+    if(box)box.innerHTML=rows.map(r=>"<p><b>"+esc(r.name)+"</b>: "+r.pa.toFixed(1)+" points from the high, "+r.pb.toFixed(1)+" points against what you paid, "+r.pc.toFixed(1)+" points against the average. Score "+r.score.toFixed(1)+". Multiplier "+r.mult.toFixed(2)+"×."+(r.rsi==null?"":" Weekly RSI "+Math.round(r.rsi)+".")+"</p>").join("");
+  }
+  const signed=x=>(x<0?"−":"")+Math.abs(x*100).toFixed(2)+"%";
   if(V&&Object.keys(COST).every(k=>V[k]&&V[k].price_aud!=null)){let val=SOLD.cash,inn=SOLD.cost;for(const k in COST){const p=V[k].price_aud;val+=COST[k].units*p;inn+=COST[k].cost;}
     const be=val>0?inn/val-1:null,vc=val<inn?"down":val>inn?"up":"";
     $("tot").innerHTML="<div class='r'><span>Invested</span><span>"+A(inn)+"</span></div><div class='r'><span>Portfolio Value</span><span"+(vc?" class='"+vc+"'":"")+">"+A(val)+"</span></div>"+(be==null?"":be<=0?"<div class='r'><span>To break-even</span><span class='up'>In profit</span></div>":"<div class='r'><span>To break-even</span><span class='amber'>+"+(be*100).toFixed(1)+"%</span></div>");
-    $("rc").innerHTML=RC();countRecoup($("rc"));}
+    $("rc").innerHTML=RC();countRecoup($("rc"));
+    const end=["TSLA","SEMI","SPCX"].map(k=>V[k].date).sort().slice(-1)[0];
+    cagrBy={};
+    ["TSLA","SEMI","SPCX"].forEach(k=>{
+      const flows=FLOWS[k],value=COST[k].units*V[k].price_aud,net=flows.reduce((s,x)=>s+x[1],0);
+      const rate=moneyRate(flows,value,end),simple=value/net-1,start=flows[0][0];
+      const days=Math.round((Date.parse(end+"T00:00:00Z")-Date.parse(start+"T00:00:00Z"))/86400000);
+      const html=days<365
+        ?"<div class='gl'>Since "+niceDate(start)+": <b class='"+(simple<0?"down":"up")+"'>"+(simple<0?"down ":"up ")+Math.abs(simple*100).toFixed(2)+"%</b>. Held under 1 year, so the yearly rate <b class='"+(rate<0?"down":"up")+"'>"+signed(rate)+"</b> can swing a lot.</div>"
+        :"<div class='gl'>Growth per year: <b class='"+(rate<0?"down":"up")+"'>"+signed(rate)+"</b> since "+niceDate(start)+"</div>";
+      cagrBy[k]={html,rate,simple,start,days,net,value};
+    });
+    const all=FLOWS.TSLA.concat(FLOWS.SEMI,FLOWS.SPCX);
+    const pVal=["TSLA","SEMI","SPCX"].reduce((s,k)=>s+cagrBy[k].value,0);
+    const pRate=moneyRate(all,pVal,end),pStart=all.map(x=>x[0]).sort()[0];
+    if($("pfCagr")&&pRate!=null){$("pfCagr").hidden=false;$("pfCagr").innerHTML="Portfolio growth per year, since "+niceDate(pStart)+": <b class='"+(pRate<0?"down":"up")+"'>"+signed(pRate)+"</b>";}
+    if($("cagrNote")){$("cagrNote").hidden=false;$("cagrNote").textContent="Today's A$ value = each A$ paid × (1 + yearly rate) ^ (days since that payment ÷ 365.25). A sale counts as money that came back. The simple change is today's value divided by the net A$ paid, minus 1. The portfolio line uses every Tesla, SEMI and SpaceX payment together. Closes dated "+niceDate(end)+".";}}
   else $("tot").innerHTML="<div class='h'>–</div>";
+  const ticks=$("buyTicks");
+  if(ticks&&!ticks.dataset.on){ticks.dataset.on="1";
+    try{const saved=JSON.parse(localStorage.getItem("hub-buy-ticks")||"[]");if(Array.isArray(saved))ticks.querySelectorAll("input").forEach(el=>{el.checked=saved.includes(el.dataset.k);});}catch(e){}
+    ticks.addEventListener("change",()=>{try{localStorage.setItem("hub-buy-ticks",JSON.stringify([...ticks.querySelectorAll("input:checked")].map(el=>el.dataset.k)));}catch(e){}renderBuy();});}
+  renderBuy();
   renderPerf();
   const T=d&&d.today, f2=v=>v.toFixed(2);
   const btc=cg&&cg.bitcoin&&cg.bitcoin.usd?cg.bitcoin.usd:(T?T.BTC.close:null);
