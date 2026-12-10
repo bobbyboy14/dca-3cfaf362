@@ -514,7 +514,7 @@ const BTC_HALF = [BTC_FULL[0], BTC_FULL[1], BTC_FULL[2], [200000, 5, 70, 151438]
 const W200_FALLBACK = 67177, NEAR = 0.10; // "near" = within 10% below a rung
 
 const SDEF = {
-  tsla: { base: "75", shares: "41", avg: "421", dep: "25595", day: "Monday", fee: "3" },
+  tsla: { base: "75", shares: "33", avg: "416", dep: "25595", day: "Monday", fee: "3" },
   mstr: { base: "75", shares: "21.56", avg: "160", dep: "4990", day: "Monday", sharesOut: "422353000", btcHeld: "848517", mnav: "" },
   tdKey: "", btcCap: "full", tpGain: "5", tab: "btc",
 };
@@ -665,7 +665,7 @@ function mnavInfo(P) {
     note: ov ? "your override" : "market cap ÷ value of its BTC; Watch above 2.0x, Discount below 0.96x" };
 }
 function renderTp(P, FX) { // rebuilds the three tables of the "Selling Tesla shares" Page with the live price
-  const v = sIn.tsla, fee = num(v.fee, 3), avg = num(v.avg, 421), held = num(v.shares, 41), g = Number(sIn.tpGain) || 5;
+  const v = sIn.tsla, fee = num(v.fee, 3), avg = num(v.avg, 416), held = num(v.shares, 33), g = Number(sIn.tpGain) || 5;
   const SELLS = [1, 2, 3, 5, 7];
   const cash = (n) => n * P - fee, loss = (n) => n * (avg - P) + fee;
   const sellCell = (n) => n + (n === 1 ? " share" : " shares") + '<br><span class="lossred">' + (loss(n) >= 0 ? "loss " + esc(aud(loss(n) / FX)) : "gain " + esc(aud(-loss(n) / FX))) +

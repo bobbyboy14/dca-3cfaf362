@@ -348,7 +348,7 @@
 <script>
 const $ = id => document.getElementById(id);
 const st = { opt: "all", yrs: 1, freq: "week", chart: null, daily: null, data: null, live: null, flags: null, sec: null, weekly: null, dcaRows: null };
-const BOB = { TSLA: { shares: 41, cost: 25595, note: "26 buys, 15 Nov 2025 to 28 Jul 2026, no sells" },
+const BOB = { TSLA: { shares: 33, cost: 25595, note: "26 buys, 15 Nov 2025 to 28 Jul 2026, no sells" },
               MSTR: { shares: 21.56, cost: 4990, note: "bought 21 to 30 Sep 2026" } };
 const aud = (v, dp = 0) => "A$" + v.toLocaleString("en-AU", { minimumFractionDigits: dp, maximumFractionDigits: dp });
 const pct = (v, dp = 1) => v == null ? "–" : (v >= 0 ? "+" : "") + (v * 100).toFixed(dp) + "%";
@@ -397,7 +397,7 @@ async function load() {
 const SHEET_URL = "https://docs.google.com/spreadsheets/d/1W7DVERD6sZYiozCwFvM9jsiaSefbZuiadeKEyMek_KU/edit";
 document.querySelectorAll("a.sheetTab").forEach(a => { a.href = SHEET_URL + "#gid=" + a.dataset.gid; });
 if (!SHEET_URL) { document.getElementById("sheetLi").hidden = true; document.getElementById("dcaSheet").hidden = true; }
-const COST = { BTC: { units: 0.1336, cost: 16500 }, TSLA: { units: 41, cost: 25595 }, MSTR: { units: 21.56, cost: 4990 } };
+const COST = { BTC: { units: 0.1336, cost: 16500 }, TSLA: { units: 33, cost: 25595 }, MSTR: { units: 21.56, cost: 4990 } };
 const NAMES = { BTC: "Bitcoin", TSLA: "Tesla", MSTR: "Strategy (MSTR)", SEMI: "SEMI" };
 
 function renderWeekly() {
