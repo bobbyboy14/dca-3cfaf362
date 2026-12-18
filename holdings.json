@@ -1,19 +1,19 @@
 {
- "generated_utc": "2026-12-18T16:05+00:00",
+ "generated_utc": "2026-12-18T20:41+00:00",
  "holdings": {
   "NVIDIA": {
    "ticker": "NVDA",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 136.85,
-   "change": -0.0067
+   "close": 140.05,
+   "change": 0.01659
   },
   "Micron": {
    "ticker": "MU",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 776.0,
-   "change": -0.09748
+   "close": 802.72,
+   "change": -0.0664
   },
   "TSMC": {
    "ticker": "2330.TW",
@@ -26,15 +26,15 @@
    "ticker": "AMD",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 502.37,
-   "change": -0.00948
+   "close": 512.1,
+   "change": 0.0097
   },
   "Broadcom": {
    "ticker": "AVGO",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 388.18,
-   "change": -0.00222
+   "close": 390.96,
+   "change": 0.00491
   },
   "SK hynix": {
    "ticker": "000660.KS",
@@ -47,64 +47,64 @@
    "ticker": "ASML.AS",
    "currency": "EUR",
    "date": "2026-12-18",
-   "close": 1317.0,
-   "change": 0.01386
+   "close": 1322.6,
+   "change": 0.01817
   },
   "Intel": {
    "ticker": "INTC",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 57.04,
-   "change": -0.02637
+   "close": 58.19,
+   "change": -0.00683
   },
   "Applied Materials": {
    "ticker": "AMAT",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 317.99,
-   "change": -0.02627
+   "close": 325.62,
+   "change": -0.00289
   },
   "Lam Research": {
    "ticker": "LRCX",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 192.68,
-   "change": -0.03491
+   "close": 195.43,
+   "change": -0.02114
   },
   "Texas Instruments": {
    "ticker": "TXN",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 292.23,
-   "change": 0.00462
+   "close": 299.02,
+   "change": 0.02797
   },
   "KLA": {
    "ticker": "KLAC",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 150.38,
-   "change": -0.00605
+   "close": 153.49,
+   "change": 0.01447
   },
   "Analog Devices": {
    "ticker": "ADI",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 363.14,
-   "change": 0.00079
+   "close": 368.58,
+   "change": 0.01575
   },
   "Qualcomm": {
    "ticker": "QCOM",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 167.09,
-   "change": -0.00548
+   "close": 169.85,
+   "change": 0.01095
   },
   "Marvell": {
    "ticker": "MRVL",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 173.11,
-   "change": -0.02026
+   "close": 173.62,
+   "change": -0.01738
   },
   "MediaTek": {
    "ticker": "2454.TW",
@@ -138,8 +138,8 @@
    "ticker": "IFX.DE",
    "currency": "EUR",
    "date": "2026-12-18",
-   "close": 49.65,
-   "change": 0.03534
+   "close": 50.0,
+   "change": 0.04254
   },
   "ASE Technology": {
    "ticker": "3711.TW",
@@ -152,22 +152,22 @@
    "ticker": "NXPI",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 271.71,
-   "change": -0.00383
+   "close": 274.11,
+   "change": 0.00495
   },
   "TE Connectivity": {
    "ticker": "TEL",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 211.93,
-   "change": 0.01186
+   "close": 215.08,
+   "change": 0.02688
   },
   "Monolithic Power": {
    "ticker": "MPWR",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 1515.99,
-   "change": -0.01557
+   "close": 1540.46,
+   "change": 0.00032
   },
   "Samsung Electro-Mechanics": {
    "ticker": "009150.KS",
@@ -180,15 +180,15 @@
    "ticker": "COHR",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 288.96,
-   "change": 0.00553
+   "close": 294.0,
+   "change": 0.02307
   },
   "Teradyne": {
    "ticker": "TER",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 244.98,
-   "change": -0.04005
+   "close": 247.2,
+   "change": -0.03135
   },
   "UMC": {
    "ticker": "2303.TW",
@@ -201,8 +201,8 @@
    "ticker": "ALAB",
    "currency": "USD",
    "date": "2026-12-18",
-   "close": 235.51,
-   "change": -0.00967
+   "close": 236.95,
+   "change": -0.00362
   },
   "Renesas": {
    "ticker": "6723.T",
