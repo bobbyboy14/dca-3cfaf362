@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-20T00:58+00:00",
+ "generated_utc": "2026-12-21T01:16+00:00",
  "holdings": {
   "NVIDIA": {
    "ticker": "NVDA",
@@ -39,9 +39,9 @@
   "SK hynix": {
    "ticker": "000660.KS",
    "currency": "KRW",
-   "date": "2026-12-18",
-   "close": 1225000.0,
-   "change": 0.00082
+   "date": "2026-12-21",
+   "close": 1212000.0,
+   "change": -0.01061
   },
   "ASML": {
    "ticker": "ASML.AS",
@@ -116,23 +116,23 @@
   "Advantest": {
    "ticker": "6857.T",
    "currency": "JPY",
-   "date": "2026-12-18",
-   "close": 29285.0,
-   "change": 0.04945
+   "date": "2026-12-21",
+   "close": 29510.0,
+   "change": 0.00768
   },
   "Tokyo Electron": {
    "ticker": "8035.T",
    "currency": "JPY",
-   "date": "2026-12-18",
-   "close": 8606.0,
-   "change": 0.00151
+   "date": "2026-12-21",
+   "close": 8487.0,
+   "change": -0.01383
   },
   "Kioxia": {
    "ticker": "285A.T",
    "currency": "JPY",
-   "date": "2026-12-18",
-   "close": 9623.0,
-   "change": -0.00691
+   "date": "2026-12-21",
+   "close": 9495.0,
+   "change": -0.0133
   },
   "Infineon": {
    "ticker": "IFX.DE",
@@ -172,9 +172,9 @@
   "Samsung Electro-Mechanics": {
    "ticker": "009150.KS",
    "currency": "KRW",
-   "date": "2026-12-18",
-   "close": 977000.0,
-   "change": 0.00102
+   "date": "2026-12-21",
+   "close": 982000.0,
+   "change": 0.00512
   },
   "Coherent": {
    "ticker": "COHR",
@@ -207,9 +207,9 @@
   "Renesas": {
    "ticker": "6723.T",
    "currency": "JPY",
-   "date": "2026-12-18",
-   "close": 2659.5,
-   "change": -0.08024
+   "date": "2026-12-21",
+   "close": 2450.0,
+   "change": -0.07877
   }
  }
 }
