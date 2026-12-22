@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-22T03:20+00:00",
+ "generated_utc": "2026-12-22T09:19+00:00",
  "holdings": {
   "NVIDIA": {
    "ticker": "NVDA",
@@ -19,8 +19,8 @@
    "ticker": "2330.TW",
    "currency": "TWD",
    "date": "2026-12-22",
-   "close": 2170.0,
-   "change": -0.01139
+   "close": 2145.0,
+   "change": -0.02278
   },
   "AMD": {
    "ticker": "AMD",
@@ -40,15 +40,15 @@
    "ticker": "000660.KS",
    "currency": "KRW",
    "date": "2026-12-22",
-   "close": 1193000.0,
-   "change": -0.0433
+   "close": 1182000.0,
+   "change": -0.05213
   },
   "ASML": {
    "ticker": "ASML.AS",
    "currency": "EUR",
-   "date": "2026-12-18",
-   "close": 1322.6,
-   "change": 0.01817
+   "date": "2026-12-22",
+   "close": 1256.2,
+   "change": -0.03026
   },
   "Intel": {
    "ticker": "INTC",
@@ -110,43 +110,43 @@
    "ticker": "2454.TW",
    "currency": "TWD",
    "date": "2026-12-22",
-   "close": 3840.0,
-   "change": 0.00261
+   "close": 3730.0,
+   "change": -0.02611
   },
   "Advantest": {
    "ticker": "6857.T",
    "currency": "JPY",
    "date": "2026-12-22",
-   "close": 29300.0,
-   "change": -0.02252
+   "close": 28885.0,
+   "change": -0.03636
   },
   "Tokyo Electron": {
    "ticker": "8035.T",
    "currency": "JPY",
    "date": "2026-12-22",
-   "close": 8350.0,
-   "change": -0.02282
+   "close": 8270.0,
+   "change": -0.03218
   },
   "Kioxia": {
    "ticker": "285A.T",
    "currency": "JPY",
    "date": "2026-12-22",
-   "close": 9424.0,
-   "change": 0.01377
+   "close": 9150.0,
+   "change": -0.01571
   },
   "Infineon": {
    "ticker": "IFX.DE",
    "currency": "EUR",
-   "date": "2026-12-18",
-   "close": 50.0,
-   "change": 0.04254
+   "date": "2026-12-22",
+   "close": 48.53,
+   "change": -0.0253
   },
   "ASE Technology": {
    "ticker": "3711.TW",
    "currency": "TWD",
    "date": "2026-12-22",
-   "close": 547.0,
-   "change": -0.00182
+   "close": 530.0,
+   "change": -0.03285
   },
   "NXP": {
    "ticker": "NXPI",
@@ -173,8 +173,8 @@
    "ticker": "009150.KS",
    "currency": "KRW",
    "date": "2026-12-22",
-   "close": 961000.0,
-   "change": -0.039
+   "close": 943000.0,
+   "change": -0.057
   },
   "Coherent": {
    "ticker": "COHR",
@@ -194,8 +194,8 @@
    "ticker": "2303.TW",
    "currency": "TWD",
    "date": "2026-12-22",
-   "close": 87.8,
-   "change": -0.00903
+   "close": 85.9,
+   "change": -0.03047
   },
   "Astera Labs": {
    "ticker": "ALAB",
@@ -208,8 +208,8 @@
    "ticker": "6723.T",
    "currency": "JPY",
    "date": "2026-12-22",
-   "close": 2489.5,
-   "change": -0.02697
+   "close": 2505.0,
+   "change": -0.02091
   }
  }
 }
