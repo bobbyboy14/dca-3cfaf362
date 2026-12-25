@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-25T02:35+00:00",
+ "generated_utc": "2026-12-25T09:17+00:00",
  "holdings": {
   "NVIDIA": {
    "ticker": "NVDA",
@@ -46,9 +46,9 @@
   "ASML": {
    "ticker": "ASML.AS",
    "currency": "EUR",
-   "date": "2026-12-23",
-   "close": 1262.2,
-   "change": 0.00654
+   "date": "2026-12-24",
+   "close": 1271.8,
+   "change": 0.00761
   },
   "Intel": {
    "ticker": "INTC",
@@ -117,22 +117,22 @@
    "ticker": "6857.T",
    "currency": "JPY",
    "date": "2026-12-25",
-   "close": 26770.0,
-   "change": -0.01671
+   "close": 26625.0,
+   "change": -0.02204
   },
   "Tokyo Electron": {
    "ticker": "8035.T",
    "currency": "JPY",
    "date": "2026-12-25",
-   "close": 8027.0,
-   "change": -0.0169
+   "close": 8022.0,
+   "change": -0.01751
   },
   "Kioxia": {
    "ticker": "285A.T",
    "currency": "JPY",
    "date": "2026-12-25",
-   "close": 8809.0,
-   "change": -0.01244
+   "close": 8847.0,
+   "change": -0.00818
   },
   "Infineon": {
    "ticker": "IFX.DE",
@@ -208,8 +208,8 @@
    "ticker": "6723.T",
    "currency": "JPY",
    "date": "2026-12-25",
-   "close": 2494.0,
-   "change": -0.01792
+   "close": 2524.5,
+   "change": -0.00591
   }
  }
 }
