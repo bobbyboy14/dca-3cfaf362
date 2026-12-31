@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-30T22:51+00:00",
+ "generated_utc": "2026-12-31T02:43+00:00",
  "holdings": {
   "NVIDIA": {
    "ticker": "NVDA",
@@ -18,9 +18,9 @@
   "TSMC": {
    "ticker": "2330.TW",
    "currency": "TWD",
-   "date": "2026-12-30",
-   "close": 2175.0,
-   "change": 0.01636
+   "date": "2026-12-31",
+   "close": 2150.0,
+   "change": -0.01149
   },
   "AMD": {
    "ticker": "AMD",
@@ -46,9 +46,9 @@
   "ASML": {
    "ticker": "ASML.AS",
    "currency": "EUR",
-   "date": "2026-12-30",
-   "close": 1294.6,
-   "change": -0.002
+   "date": "2026-12-29",
+   "close": 1297.2,
+   "change": -0.00062
   },
   "Intel": {
    "ticker": "INTC",
@@ -109,9 +109,9 @@
   "MediaTek": {
    "ticker": "2454.TW",
    "currency": "TWD",
-   "date": "2026-12-30",
-   "close": 3720.0,
-   "change": 0.01224
+   "date": "2026-12-31",
+   "close": 3730.0,
+   "change": 0.00269
   },
   "Advantest": {
    "ticker": "6857.T",
@@ -137,16 +137,16 @@
   "Infineon": {
    "ticker": "IFX.DE",
    "currency": "EUR",
-   "date": "2026-12-30",
-   "close": 49.44,
-   "change": 0.00539
+   "date": "2026-12-29",
+   "close": 49.17,
+   "change": 0.00143
   },
   "ASE Technology": {
    "ticker": "3711.TW",
    "currency": "TWD",
-   "date": "2026-12-30",
-   "close": 514.0,
-   "change": -0.01154
+   "date": "2026-12-31",
+   "close": 513.0,
+   "change": -0.00195
   },
   "NXP": {
    "ticker": "NXPI",
@@ -193,9 +193,9 @@
   "UMC": {
    "ticker": "2303.TW",
    "currency": "TWD",
-   "date": "2026-12-30",
-   "close": 84.0,
-   "change": -0.00943
+   "date": "2026-12-31",
+   "close": 83.7,
+   "change": -0.00357
   },
   "Astera Labs": {
    "ticker": "ALAB",
