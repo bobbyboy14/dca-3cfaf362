@@ -1,5 +1,5 @@
 {
- "generated_utc": "2026-12-31T02:43+00:00",
+ "generated_utc": "2026-12-31T03:18+00:00",
  "holdings": {
   "NVIDIA": {
    "ticker": "NVDA",
@@ -19,8 +19,8 @@
    "ticker": "2330.TW",
    "currency": "TWD",
    "date": "2026-12-31",
-   "close": 2150.0,
-   "change": -0.01149
+   "close": 2160.0,
+   "change": -0.0069
   },
   "AMD": {
    "ticker": "AMD",
@@ -110,8 +110,8 @@
    "ticker": "2454.TW",
    "currency": "TWD",
    "date": "2026-12-31",
-   "close": 3730.0,
-   "change": 0.00269
+   "close": 3745.0,
+   "change": 0.00672
   },
   "Advantest": {
    "ticker": "6857.T",
@@ -145,8 +145,8 @@
    "ticker": "3711.TW",
    "currency": "TWD",
    "date": "2026-12-31",
-   "close": 513.0,
-   "change": -0.00195
+   "close": 518.0,
+   "change": 0.00778
   },
   "NXP": {
    "ticker": "NXPI",
@@ -194,8 +194,8 @@
    "ticker": "2303.TW",
    "currency": "TWD",
    "date": "2026-12-31",
-   "close": 83.7,
-   "change": -0.00357
+   "close": 84.1,
+   "change": 0.00119
   },
   "Astera Labs": {
    "ticker": "ALAB",
