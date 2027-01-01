@@ -1,5 +1,5 @@
 {
- "generated_utc": "2027-01-01T05:31+00:00",
+ "generated_utc": "2027-01-01T14:18+00:00",
  "holdings": {
   "NVIDIA": {
    "ticker": "NVDA",
@@ -46,9 +46,9 @@
   "ASML": {
    "ticker": "ASML.AS",
    "currency": "EUR",
-   "date": "2026-12-30",
-   "close": 1294.6,
-   "change": -0.002
+   "date": "2026-12-31",
+   "close": 1290.2,
+   "change": -0.0034
   },
   "Intel": {
    "ticker": "INTC",
